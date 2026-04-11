@@ -127,7 +127,7 @@ Since this was built manually via the AWS Console, here's a step-by-step guide t
 
 ## Author
 
-**Cun**
+**Shyam**
 - GitHub: [@GitHub](https://github.com/Shyam-Narasimha-Tadicharla)
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/shyam-narasimha-tadicharla-750b6727a/)
 
