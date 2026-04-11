@@ -123,13 +123,13 @@ Since this was built manually via the AWS Console, here's a step-by-step guide t
 
 ## Architecture Diagram
 
-![AWS Architecture](./architecture.png)
+![AWS Architecture](./AWS-Networking-Basic-Architecture.png)
 
 ## Author
 
 **Cun**
-- GitHub: [@your-github](https://github.com/your-github)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-linkedin)
+- GitHub: [@GitHub](https://github.com/Shyam-Narasimha-Tadicharla)
+- LinkedIn: [LinkedIn](https://www.linkedin.com/in/shyam-narasimha-tadicharla-750b6727a/)
 
 ---
 ⭐ If this helped you understand AWS VPC networking, give it a star!
